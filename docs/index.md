@@ -1,11 +1,13 @@
-# My Tutorial
+# The Facility Data Scope (FaDaScope) tutorial (for version 1.52RE)
 
 <div class="hero" markdown>
 
-## A clear, illustrated workflow
+## A step-by-step guided documentation to get started with FaDaScope
 
-Use this website to guide readers from preparation to interpretation, with
-screenshots, tables, warnings, and concise explanations.
+This tutorial explains how to configure, use and process FaDaScope data in a shared
+microscopy facility.
+
+It is intended for facility staff with no programming experience.
 
 [Start the tutorial](getting-started.md){ .md-button .md-button--primary }
 [View all steps](tutorial/index.md){ .md-button }
