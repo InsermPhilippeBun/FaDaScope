@@ -1,14 +1,10 @@
-site_name: My Tutorial
-site_description: A clear, illustrated, step-by-step tutorial
-site_author: Your Name
+site_name: Facility Data Scope Suite Tutorial
+site_description: A complete and illustrated step-by-step tutorial for shared research facility staff
+site_author: Philippe
 
-# Replace these two addresses before publishing.
-# User site example:
-# site_url: https://YOUR_USERNAME.github.io/
-# Project site example:
-site_url: https://YOUR_USERNAME.github.io/YOUR_REPOSITORY/
-repo_url: https://github.com/YOUR_USERNAME/YOUR_REPOSITORY
-repo_name: YOUR_USERNAME/YOUR_REPOSITORY
+site_url: https://InsermPhilippeBun.github.io/FaDaScope/
+repo_url: https://github.com/InsermPhilippeBun/FaDaScope
+repo_name: InsermPhilippeBun/FaDaScope
 edit_uri: edit/main/docs/
 
 theme:
@@ -85,4 +81,4 @@ nav:
   - Troubleshooting: troubleshooting.md
   - About: about.md
 
-copyright: Copyright &copy; 2026 Your Name
+copyright: Copyright &copy; 2026 Philippe Bun
