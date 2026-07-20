@@ -75,7 +75,7 @@ nav:
   - Getting started: getting-started.md
   - Tutorial:
       - Overview: tutorial/index.md
-      - Step 1 — the Editor. Create the configuration file (json): tutorial/step-1.md
+      - Step 1 — the Editor. Create the configuration file (json): tutorial/the_editor.md
       - Step 2 — the Insights. Collect and Clean the data (db): tutorial/step-2.md
       - Step 3 — the Pseudonymizer and Spotlights. Generate a quick visual of key metrics (pdf/png/eps): tutorial/step-3.md
   - Troubleshooting: troubleshooting.md
