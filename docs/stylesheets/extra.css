@@ -1,0 +1,65 @@
+/* Brand variables */
+:root {
+  --tutorial-radius: 0.75rem;
+  --tutorial-shadow: 0 0.35rem 1.2rem rgba(0, 0, 0, 0.10);
+}
+
+/* Optional: use a distinct heading font without distributing font files. */
+.md-typeset h1,
+.md-typeset h2 {
+  font-family: "Aptos Display", "Segoe UI", Arial, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+/* Landing-page panel */
+.hero {
+  padding: 1.5rem 1.75rem;
+  margin: 0.5rem 0 2rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: var(--tutorial-radius);
+  background:
+    linear-gradient(
+      135deg,
+      var(--md-primary-fg-color--light),
+      transparent 65%
+    );
+}
+
+/* Images */
+.md-typeset figure {
+  margin: 1.5rem auto;
+}
+
+.md-typeset figure img,
+.md-typeset > p > img {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: var(--tutorial-radius);
+  box-shadow: var(--tutorial-shadow);
+}
+
+.md-typeset figcaption {
+  max-width: 46rem;
+  font-size: 0.82rem;
+}
+
+/* Tables */
+.md-typeset table:not([class]) {
+  display: table;
+  width: 100%;
+  border-radius: 0.4rem;
+  overflow: hidden;
+}
+
+.md-typeset table:not([class]) th {
+  font-weight: 700;
+}
+
+/* Make buttons easier to distinguish */
+.md-typeset .md-button {
+  border-radius: 999px;
+}
+
+/* Improve readability on wide displays */
+.md-grid {
+  max-width: 78rem;
+}

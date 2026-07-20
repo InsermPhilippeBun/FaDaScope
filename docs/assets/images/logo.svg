@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Tutorial logo placeholder</title>
+  <rect width="128" height="128" rx="24" fill="#4051b5"/>
+  <path d="M30 34h68v12H30zm0 24h68v12H30zm0 24h44v12H30z" fill="#ffffff"/>
+  <circle cx="94" cy="88" r="17" fill="#00bfa5"/>
+  <path d="M87 88l5 5 10-12" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
