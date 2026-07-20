@@ -3,7 +3,6 @@
 <div class="hero" markdown>
 
 ## A step-by-step guided documentation to get started with FaDaScope
-
 This tutorial explains how to configure, use and process FaDaScope data in a shared
 microscopy facility.
 
@@ -18,27 +17,19 @@ It is intended for facility staff with no programming experience.
 
 <div class="grid cards" markdown>
 
--   :material-numeric-1-circle:{ .lg .middle } **Prepare**
-
-    ---
-
-    Explain prerequisites, files, settings, and expected inputs.
+-   **the Editor**
+    Building the custom configuration file (json file format)
 
     [Open Step 1](tutorial/step-1.md)
 
--   :material-numeric-2-circle:{ .lg .middle } **Run**
-
-    ---
-
-    Present the procedure as short, verifiable actions.
+-   **the Gatekeeper**
+    User graphical interface built from the configuration file
 
     [Open Step 2](tutorial/step-2.md)
 
--   :material-chart-box:{ .lg .middle } **Interpret**
-
-    ---
-
-    Explain outputs, quality checks, and limitations.
+-   **the Insights**
+    Collecting, Cleaning and Formatting data filled by users.
+    Export and Generate key usage metrics and quick visual figure (+Spotlights)
 
     [Open Step 3](tutorial/step-3.md)
 
