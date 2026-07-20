@@ -75,10 +75,11 @@ nav:
   - Getting started: getting-started.md
   - Tutorial:
       - Overview: tutorial/index.md
-      - Step 1 — Prepare: tutorial/step-1.md
-      - Step 2 — Run: tutorial/step-2.md
-      - Step 3 — Interpret: tutorial/step-3.md
+      - Step 1 — the Editor. Create the configuration file (json): tutorial/step-1.md
+      - Step 2 — the Insights. Collect and Clean the data (db): tutorial/step-2.md
+      - Step 3 — the Pseudonymizer and Spotlights. Generate a quick visual of key metrics (pdf/png/eps): tutorial/step-3.md
+      - Step A — the GateKeeper. What users will face: tutorial/step-A.md
   - Troubleshooting: troubleshooting.md
   - About: about.md
 
-copyright: Copyright &copy; 2026 Philippe Bun
+copyright: Copyright © 2026 Philippe Bun
